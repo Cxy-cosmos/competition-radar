@@ -1,0 +1,15 @@
+# 运行时状态与本地缓存
+.updater-state.json
+
+# 旧版备份（不上传）
+backup-*/
+
+# WorkBuddy 本地文件
+*.miora
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/

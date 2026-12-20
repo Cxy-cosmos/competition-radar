@@ -1,0 +1,67 @@
+[
+ {
+  "id": "lanqiao",
+  "tracks": [
+   {
+    "n": "软件赛",
+    "start": "2026-10-01",
+    "deadline": "2026-12-18",
+    "endTime": "14:00",
+    "note": "来自官方报名指南 PDF"
+   },
+   {
+    "n": "电子赛",
+    "start": "2026-10-01",
+    "deadline": "2026-12-18",
+    "endTime": "14:00",
+    "note": "来自官方报名指南 PDF"
+   },
+   {
+    "n": "数字科技创新赛 · 数字科技应用创新",
+    "start": "2026-10-08",
+    "deadline": "2027-04-26",
+    "endTime": "14:00",
+    "note": "专项赛赛道页"
+   },
+   {
+    "n": "数字科技创新赛 · 智能装备数字化建模（大学组）",
+    "start": "2026-10-08",
+    "deadline": "2027-04-26",
+    "endTime": "14:00",
+    "note": "专项赛赛道页"
+   },
+   {
+    "n": "数字科技创新赛 · 智能装备数字化建模（职业院校组）",
+    "start": "2026-10-08",
+    "deadline": "2027-04-26",
+    "endTime": "14:00",
+    "note": "专项赛赛道页"
+   },
+   {
+    "n": "视觉艺术设计赛",
+    "start": "",
+    "deadline": "",
+    "endTime": "",
+    "note": "官网赛程仅给到月份"
+   },
+   {
+    "n": "人工智能赛",
+    "start": "",
+    "deadline": "",
+    "endTime": "",
+    "note": "官网报名指南未标注日期"
+   },
+   {
+    "n": "专项赛（鸿蒙应用开发）",
+    "start": "",
+    "deadline": "",
+    "endTime": "",
+    "note": "官网报名指南未标注日期"
+   }
+  ],
+  "_verified": [
+   "PDF:https://x-static.lanqiao.cn/upload/202610/courseimg/46997031-3782-4a65-8a2e-590172de6104.pdf",
+   "赛道页:https://dasai.lanqiao.cn/match/innovation/sign-up/matchdetail"
+  ]
+ }
+]
